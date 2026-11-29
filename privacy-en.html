@@ -26,14 +26,15 @@
 <body>
 <main>
 <h1>Kibosil Privacy Policy</h1>
-<p class="date">Effective: December 1, 2026 · First published: October 2, 2026 · <a href="privacy.html">한국어</a></p>
+<p class="date">Effective: December 1, 2026 (revised November 29, 2026 — asking for consent) · First published: October 2, 2026 · <a href="privacy.html">한국어</a></p>
 <p class="date">This is a translation of the Korean policy. If the two differ, the Korean version governs.</p>
 
-<p class="lead">Kibosil (the "app") is made by Jounghyun Yoon (the "operator"). <b>If you don't sign in, none of your personal information goes to the operator.</b>
-Signing in is your choice. <b>Only for users who sign in</b>, the operator's server (section 2) keeps what's needed for the account and for server game backup.
+<p class="lead">Kibosil (the "app") is made by Jounghyun Yoon (the "operator"). <b>If you don't agree to the collection and use of personal information, none of your personal information goes to the operator.</b>
+Signing in, server game backup and new-version notices are used only after the app asks for your consent, and <b>only for users who agree</b>, the operator's
+server (section 2) keeps what's needed for them.
 The phone app shows <b>Google AdMob ads</b>, and while ads are shown Google collects the information in section 6.</p>
 
-<h2>1. Without signing in — what the app handles and where it stays</h2>
+<h2>1. What the app handles and where it stays — what doesn't go to the operator</h2>
 <div class="tbl"><table>
   <tr><th>Data</th><th>Where it stays</th><th>Sent to the operator?</th></tr>
   <tr><td>Games, analysis, game and training records, settings</td><td>Your phone or your PC</td><td>No</td></tr>
@@ -44,8 +45,15 @@ The phone app shows <b>Google AdMob ads</b>, and while ads are shown Google coll
 <p>When your phone is linked to your PC, the two talk <b>directly over the same Wi-Fi</b>, not through the operator's server.
 If you installed Tailscale yourself to use it away from home, that connection follows Tailscale's own terms and policy.</p>
 
-<h2>2. When you sign in — what the operator's server handles</h2>
-<p>When you sign in with a passkey or a Google account in Settings → Account, the operator's server handles the following.
+<h2>2. When you agree — what the operator's server handles</h2>
+<p><b>Asking for consent:</b> the first time it starts (and when you try to sign in), the app asks whether you agree to the processing in this section.
+It also asks your age — <b>users under 14 can't use these features for now.</b> They open once a way to confirm a parent's or guardian's consent (parent email
+confirmation) is ready (the age is recorded only on that device).
+<b>You may refuse — then only signing in, server game backup and new-version notices are off, and everything else works.</b> You can withdraw consent any
+time in the app's Settings → Account — this signs you out on that device, and the account and backups left on the server are deleted as in section 4.
+The app asks again when the effective date of this policy changes.</p>
+<p>After you agree, when you sign in with a passkey or a Google account in Settings → Account, the operator's server handles the following. The app also asks
+the operator's server whether a new version is out (a few times a day — only the access log below is kept then).
 <b>No passwords are used.</b></p>
 <div class="tbl"><table>
   <tr><th>Information</th><th>Used for</th><th>Kept for</th></tr>
@@ -53,11 +61,12 @@ If you installed Tailscale yourself to use it away from home, that connection fo
   <tr><td>Passkey public key, ID and use count</td><td>Checking passkey sign-in. The passkey's private key stays on your device and never reaches the server</td><td>Until you delete the account</td></tr>
   <tr><td>A one-way transformed value of your Google account ID</td><td>Checking Google sign-in. Only the account ID is used from what Google sends; <b>email, name and photo are not stored</b></td><td>Until you delete the account</td></tr>
   <tr><td>Games you back up to the server — moves, game information (player names, date, event, notes, etc.) and analysis</td><td>Backing up and restoring games (e.g. on a new phone)</td><td>Until you delete that backup or the account</td></tr>
-  <tr><td>Access log — IP address, time, account number, the feature requested and its result</td><td>Preventing abuse and attacks, finding errors</td><td>30 days</td></tr>
+  <tr><td>Access log — IP address, time, account number (when signed in), the feature requested and its result</td><td>Preventing abuse and attacks, finding errors</td><td>30 days</td></tr>
 </table></div>
 <p>Server game backup only runs after you sign in and turn it on (it's off by default). If a game names other people (such as your opponent),
 those names are backed up with it — clear the player fields of that game or turn backup off if you don't want that.</p>
-<p>The operator uses this information only to provide the sign-in and backup you asked for and to run the service safely.
+<p>The operator uses this information only to provide the sign-in, backup and new-version notices you agreed to and to run the service safely
+(Personal Information Protection Act, Article 15(1)(1) — your consent).
 It is not sold or given to anyone else, and it is not used for ads.</p>
 
 <h2>3. Where the server is and who runs it for us</h2>
@@ -85,7 +94,7 @@ It is not sold or given to anyone else, and it is not used for ads.</p>
 <h2>5. How the information is protected</h2>
 <ul>
   <li>The app and the server talk only over encrypted connections (HTTPS).</li>
-  <li>The server runs in a space separated from other data on the operator's computer, with only the permissions it needs. Its admin page can't be opened from outside that computer.</li>
+  <li>The server runs in Google Cloud (Seoul region) under an account with only the permissions it needs, and only the operator's account manages it.</li>
   <li>No passwords are collected (passkeys and Google sign-in). The keys that confirm a sign-in are signed to prevent forgery.</li>
   <li>Bursts of requests and repeated failed checks are blocked, and access logs are used to watch for unusual access.</li>
 </ul>
@@ -120,11 +129,11 @@ They are deleted one year after replying. A problem report file, if attached, co
 
 <h2>9. Age</h2>
 <p>The app's store age rating is 13+. Because Google collects device identifiers for ads (section 6), <b>users under 14 should use the app with a
-parent's or guardian's consent</b>. The same applies to signing in and server game backup. Ads shown in the app are limited to Teen or lower.
+parent's or guardian's consent</b>. Users under 14 can't use signing in, server game backup or new-version notices for now (section 2). Ads shown in the app are limited to Teen or lower.
 Users under 14 should also send contact emails together with a parent or guardian.</p>
 
 <h2>10. Your rights</h2>
-<p>You can see, correct, delete or stop the processing of your information at any time. You can see your account number and backed-up games in the app's
+<p>You can see, correct, delete or stop the processing of your information at any time, and you can withdraw consent (the app's Settings → Account). You can see your account number and backed-up games in the app's
 Settings → Account and delete them as in section 4. Send other requests to the contact in section 11 and they will be handled without delay.</p>
 
 <h2>11. Privacy officer · contact</h2>
